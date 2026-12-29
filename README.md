@@ -9,7 +9,7 @@
 
 </div>
 
-![Animated hero](hero.svg?v=5)
+![Animated hero](hero.svg?v=6)
 
 <div align="center">
   <img src="./character-portrait.png" width="260" alt="Sai Krishna anime character portrait"/>
