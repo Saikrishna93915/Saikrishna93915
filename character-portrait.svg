@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="500" height="500" viewBox="0 0 500 500">
+  <rect width="500" height="500" rx="32" fill="#101323"/>
+  <defs>
+    <clipPath id="portraitClip">
+      <circle cx="250" cy="250" r="190"/>
+    </clipPath>
+  </defs>
+  <image href="./character-portrait.png"
+         x="60" y="60" width="380" height="380"
+         preserveAspectRatio="xMidYMid slice"
+         clip-path="url(#portraitClip)"/>
+  <circle cx="250" cy="250" r="192"
+          fill="none" stroke="#22d3ee" stroke-width="5"/>
+</svg>
