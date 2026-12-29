@@ -9,16 +9,21 @@
 
 </div>
 
-![Animated hero](hero.svg?v=4)
+![Animated hero](hero.svg?v=5)
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Saikrishna93915/Saikrishna93915/animated-profile-build/character-portrait.png" width="280" alt="Sai Krishna anime character portrait"/>
+  <img src="https://raw.githubusercontent.com/Saikrishna93915/Saikrishna93915/animated-profile-build/character-portrait.png" width="260" alt="Sai Krishna anime character portrait"/>
 </div>
 
-![About me](about-life.svg?v=1)
+![What I build](about-life.svg?v=2)
 
-![Technology stack](stack.svg?v=1)
+![Hobbies and interests](hobbies.svg?v=1)
 
-![Developer dashboard](id-dashboard.svg?v=1)
+![Technology orbit and stack](stack.svg?v=2)
+
+![Developer ID and dashboard](id-dashboard.svg?v=2)
+
+![Projects and contribution city](projects-city.svg?v=1)
 
 ## Selected projects
 
@@ -36,10 +41,16 @@
 - AI-powered applications and automation
 - Building reliable full-stack products
 
-![Connect](connect.svg?v=1)
+![Connect with me](connect.svg?v=2)
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Saikrishna93915/Saikrishna93915/animated-profile-build/character-portrait.png" width="180" alt="Sai Krishna character"/>
+  <br/>
+  <sub>Keep learning · Keep building · Keep securing</sub>
+</div>
 
 ---
 
 <div align="center">
-  <sub>Designed with SVG, CSS and SMIL · Built by Sai Krishna</sub>
+  <sub>Animated with SVG and SMIL · Built by Sai Krishna</sub>
 </div>
