@@ -1,29 +1,37 @@
 name: Generate 3D contribution profile
+
 on:
   push:
     branches:
+      - main
       - animated-profile-build
     paths:
       - ".github/workflows/profile-3d.yml"
   schedule:
+    # GitHub schedules workflows from the default branch only.
     - cron: "17 18 * * *"
   workflow_dispatch:
+
 permissions:
   contents: write
+
 concurrency:
   group: profile-3d-${{ github.ref }}
   cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
+
       - name: Generate 3D contribution profile
         uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: Saikrishna93915
+
       - name: Commit generated profile
         run: |
           git config user.name github-actions[bot]
