@@ -10,6 +10,9 @@
 </div>
 
 ![Animated hero](hero.svg?v=1)
+<div align="center">
+  <img src="character-portrait.png" width="280" alt="Sai Krishna anime character portrait"/>
+</div>
 
 ![About me](about-life.svg?v=1)
 
