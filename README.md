@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Saikrishna93915/Saikrishna93915** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sai Krishna 👋
 
-Here are some ideas to get you started:
+### Software Engineer · Full-Stack Developer · Cybersecurity Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub](https://img.shields.io/badge/GitHub-Saikrishna93915-181717?style=for-the-badge&logo=github)](https://github.com/Saikrishna93915)
+[![Email](https://img.shields.io/badge/Email-Contact-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saichowdary23690@gmail.com)
+
+</div>
+
+![Animated hero](hero.svg?v=1)
+
+![About me](about-life.svg?v=1)
+
+![Technology stack](stack.svg?v=1)
+
+![Developer dashboard](id-dashboard.svg?v=1)
+
+## Selected projects
+
+| Project | Focus | Technologies |
+|---|---|---|
+| CyberIntel Hub | Cyber threat intelligence and research | Python, FastAPI |
+| Brute Force Login Detector | Login monitoring and detection | Python, Flask |
+| IEP Commerce Platform | Full-stack e-commerce application | React, Node.js, MongoDB |
+| Firewall Configuration & Security Monitoring | Network security practice | Linux, networking tools |
+
+## What I'm exploring
+
+- Application security, VAPT and secure software development
+- AWS and cloud security fundamentals
+- AI-powered applications and automation
+- Building reliable full-stack products
+
+![Connect](connect.svg?v=1)
+
+---
+
+<div align="center">
+  <sub>Designed with SVG, CSS and SMIL · Built by Sai Krishna</sub>
+</div>
