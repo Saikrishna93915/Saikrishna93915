@@ -9,7 +9,7 @@
 
 </div>
 
-![Animated hero](hero.svg?v=3)
+![Animated hero](hero.svg?v=4)
 <div align="center">
   <img src="https://raw.githubusercontent.com/Saikrishna93915/Saikrishna93915/animated-profile-build/character-portrait.png" width="280" alt="Sai Krishna anime character portrait"/>
 </div>
