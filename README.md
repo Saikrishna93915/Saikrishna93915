@@ -11,7 +11,7 @@
 
 ![Animated hero](hero.svg?v=1)
 <div align="center">
-  <img src="character-portrait.png" width="280" alt="Sai Krishna anime character portrait"/>
+  <img src="https://raw.githubusercontent.com/Saikrishna93915/Saikrishna93915/animated-profile-build/character-portrait.png" width="280" alt="Sai Krishna anime character portrait"/>
 </div>
 
 ![About me](about-life.svg?v=1)
