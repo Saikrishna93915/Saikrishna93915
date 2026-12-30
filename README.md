@@ -9,12 +9,6 @@
 
 ![Animated hero with anime portrait](hero.svg?v=8)
 
-<div align="center">
-  <img src="./character-portrait.png" width="190" alt="Sai Krishna anime character portrait"/>
-  <br/>
-  <sub>My illustrated developer avatar</sub>
-</div>
-
 ---
 
 ![About me](about-life.svg?v=3)
