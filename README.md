@@ -42,7 +42,7 @@
 
 ![GitHub Activity](github-activity-heading.svg)
 
-![3D contribution profile](profile-3d-contrib/profile-night-view.svg)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Saikrishna93915&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity)](https://github.com/Saikrishna93915)
 
 </div>
 
