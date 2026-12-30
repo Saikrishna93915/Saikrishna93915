@@ -7,7 +7,7 @@
 
 </div>
 
-![Animated hero with anime portrait](hero.svg?v=9)
+![Animated hero with anime portrait](hero.svg?v=10)
 
 ---
 
