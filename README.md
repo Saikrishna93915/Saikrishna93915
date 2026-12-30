@@ -7,7 +7,7 @@
 
 </div>
 
-![Animated hero with anime portrait](hero-banner.png?v=2)
+![Animated hero with anime portrait](hero.svg?v=6)
 
 <div align="center">
   <img src="./character-portrait.png" width="190" alt="Sai Krishna anime character portrait"/>
