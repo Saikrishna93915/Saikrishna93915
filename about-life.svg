@@ -1,4 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300"><defs><clipPath id="aboutPortrait"><circle cx="900" cy="150" r="112"/></clipPath><linearGradient id="ag"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs><rect width="1100" height="300" rx="24" fill="#101323" stroke="#334155"/><g font-family="monospace"><text x="45" y="65" fill="#22d3ee" font-size="17">01 / ABOUT ME</text><text x="45" y="120" fill="#f8fafc" font-size="31">Curious by nature. Builder by choice.</text><text x="45" y="175" fill="#cbd5e1" font-size="19">I build full-stack web applications and explore secure, reliable technology.</text><text x="45" y="225" fill="#c4b5fd" font-size="17">Interests: Application Security · Cloud · AI · Automation</text></g><circle cx="900" cy="150" r="116" fill="#7c3aed" opacity=".14"/><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA5sAAAOnCAYAAACu01LGAAEAAElEQVR4nOz9
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340">
+<defs><linearGradient id="aboutEdge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient><radialGradient id="aboutGlow"><stop stop-color="#8b5cf6" stop-opacity=".34"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient><clipPath id="aboutPortrait"><circle cx="916" cy="172" r="110"/></clipPath></defs>
+<rect width="1100" height="340" rx="28" fill="#0b1020" stroke="#29334d"/>
+<rect x="2" y="2" width="1096" height="336" rx="26" fill="none" stroke="url(#aboutEdge)" stroke-opacity=".45"/>
+<circle cx="916" cy="172" r="158" fill="url(#aboutGlow)"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+<text x="54" y="60" fill="#67e8f9" font-size="15" letter-spacing="3">01  /  ABOUT ME</text>
+<text x="54" y="122" fill="#f8fafc" font-size="36" font-weight="700">Curious by nature.</text>
+<text x="54" y="164" fill="#c4b5fd" font-size="36" font-weight="700">Builder by choice.</text>
+<text x="56" y="211" fill="#cbd5e1" font-size="17">I build full-stack applications and explore</text>
+<text x="56" y="238" fill="#cbd5e1" font-size="17">secure, reliable and intelligent technology.</text>
+<g font-size="13" font-weight="600"><rect x="54" y="270" width="154" height="34" rx="17" fill="#17243a" stroke="#334155"/><text x="131" y="292" text-anchor="middle" fill="#67e8f9">FULL-STACK</text><rect x="220" y="270" width="146" height="34" rx="17" fill="#211a3b" stroke="#514078"/><text x="293" y="292" text-anchor="middle" fill="#c4b5fd">APP SECURITY</text><rect x="378" y="270" width="100" height="34" rx="17" fill="#2a1932" stroke="#62405e"/><text x="428" y="292" text-anchor="middle" fill="#f9a8d4">AI</text></g>
+</g>
+<circle cx="916" cy="172" r="116" fill="#7c3aed" opacity=".16"/>
+<image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA5sAAAOnCAYAAACu01LGAAEAAElEQVR4nOz9
 d3xc130n/H++57bpFRh0gAA7wN4pUSLVq2VJNmVbdlzjxImz3jy7ybOb8luS
 z2ZTNsmzSWznieUSd8uiXEX1BjX2TgIkSPQ2wACY3m475/eHRJumRVmWHav4
 vF8vvKbduXNxp9z5zPcUQJIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIk
@@ -21113,4 +21127,6 @@ TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0
 TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0
 TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdP8/8P/AXhHicruOuLy
 AAAAAElFTkSuQmCC
-" x="788" y="38" width="224" height="224" preserveAspectRatio="xMidYMid meet" clip-path="url(#aboutPortrait)"/><circle cx="900" cy="150" r="116" fill="none" stroke="url(#ag)" stroke-width="3"/></svg>
+" x="806" y="62" width="220" height="220" preserveAspectRatio="xMidYMid meet" clip-path="url(#aboutPortrait)"/>
+<circle cx="916" cy="172" r="116" fill="none" stroke="url(#aboutEdge)" stroke-width="3"/>
+</svg>
