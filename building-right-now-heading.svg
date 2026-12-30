@@ -1,14 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="58" viewBox="0 0 520 58" role="img" aria-label="Building Right Now">
-  <defs>
-    <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
-    <filter id="glow" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  </defs>
-  <rect x="1" y="1" width="518" height="56" rx="12" fill="#111827" fill-opacity=".55" stroke="#334155" stroke-opacity=".7"/>
-  <circle cx="25" cy="29" r="13" fill="#22d3ee" fill-opacity=".16" stroke="#22d3ee" stroke-opacity=".7"/>
-  <text x="25" y="34" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#22d3ee">⌘</text>
-  <text x="50" y="36" font-family="Arial,sans-serif" font-size="21" font-weight="600" fill="#e5e7eb">Building Right Now</text>
-  <path d="M50 47 H470" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
-  <path d="M50 47 H150" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round" filter="url(#glow)">
-    <animate attributeName="x2" values="150;470;150" dur="5s" repeatCount="indefinite"/>
-  </path>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="54" viewBox="0 0 760 54" role="img" aria-label="Building Right Now">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+<circle cx="13" cy="25" r="4" fill="#22D3EE"><animate attributeName="opacity" values=".45;1;.45" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="29" y="33" fill="#E5E7EB" font-family="Arial,sans-serif" font-size="25" font-weight="700">Building Right Now</text>
+<path d="M29 46H735" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M29 46H180" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round"><animate attributeName="x2" values="100;735;100" dur="6s" repeatCount="indefinite"/></path>
 </svg>
