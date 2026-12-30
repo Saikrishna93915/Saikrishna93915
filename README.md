@@ -11,22 +11,15 @@
 
 ---
 
-![About me](about-life.svg?v=4)
+![About me](about-life.svg?v=5)
 
-![Interests beyond coding](hobbies.svg?v=3)
+![Interests beyond coding](hobbies.svg?v=4)
 
-![Technology stack](stack.svg?v=4)
+![Technology stack](stack.svg?v=5)
 
-![Developer profile](id-dashboard.svg?v=4)
+![Developer profile](id-dashboard.svg?v=5)
 
-## Selected projects
-
-| Project | What it does | Technologies |
-|---|---|---|
-| CyberIntel Hub | Cyber threat intelligence and security research | Python, FastAPI |
-| Brute Force Login Detector | Detects suspicious repeated login attempts | Python, Flask |
-| IEP Commerce Platform | Full-stack e-commerce application | React, Node.js, MongoDB |
-| Firewall Configuration & Security Monitoring | Network security configuration and monitoring | Linux, networking tools |
+![Selected projects](projects.svg?v=1)
 
 ## Currently exploring
 
@@ -39,7 +32,7 @@
 
 ![3D contribution profile](profile-3d-contrib/profile-night-view.svg)
 
-![Connect with me](connect.svg?v=4)
+![Connect with me](connect.svg?v=5)
 
 <div align="center">
   <sub>Keep learning · Keep building · Keep securing</sub>
