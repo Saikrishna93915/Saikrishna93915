@@ -1,7 +1,5 @@
 <div align="center">
 
-# Hi, I'm Sai Krishna 👋
-
 ### Software Engineer · Full-Stack Developer · Cybersecurity Enthusiast
 
 [![GitHub](https://img.shields.io/badge/GitHub-Saikrishna93915-181717?style=for-the-badge&logo=github)](https://github.com/Saikrishna93915)
@@ -9,55 +7,46 @@
 
 </div>
 
-![Animated hero with anime portrait](hero-banner.png?v=1)
+![Animated hero with anime portrait](hero-banner.png?v=2)
 
 <div align="center">
-  <img src="./character-portrait.png" width="260" alt="Sai Krishna anime character portrait"/>
-</div>
-
-![What I build](about-life.svg?v=2)
-
-![Hobbies and interests](hobbies.svg?v=2)
-
-![Technology orbit and stack](stack.svg?v=3)
-
-![Developer ID and dashboard](id-dashboard.svg?v=3)
-
-![Selected projects](projects-city.svg?v=2)
-
-## Live 3D contribution profile
-
-This visual is generated automatically by GitHub Actions from your public contribution activity. The daily schedule runs from the default branch.
-
-![3D contribution profile](profile-3d-contrib/profile-night-view.svg)
-
-
-## Project details
-
-| Project | Focus | Technologies |
-|---|---|---|
-| CyberIntel Hub | Cyber threat intelligence and research | Python, FastAPI |
-| Brute Force Login Detector | Login monitoring and detection | Python, Flask |
-| IEP Commerce Platform | Full-stack e-commerce application | React, Node.js, MongoDB |
-| Firewall Configuration & Security Monitoring | Network security practice | Linux, networking tools |
-
-## What I'm exploring
-
-- Application security, VAPT and secure software development
-- AWS and cloud security fundamentals
-- AI-powered applications and automation
-- Building reliable full-stack products
-
-![Connect with me](connect.svg?v=3)
-
-<div align="center">
-  <img src="./character-portrait.png" width="180" alt="Sai Krishna character"/>
+  <img src="./character-portrait.png" width="190" alt="Sai Krishna anime character portrait"/>
   <br/>
-  <sub>Keep learning · Keep building · Keep securing</sub>
+  <sub>My illustrated developer avatar</sub>
 </div>
 
 ---
 
+![About me](about-life.svg?v=3)
+
+![Interests beyond coding](hobbies.svg?v=3)
+
+![Technology stack](stack.svg?v=4)
+
+![Developer profile](id-dashboard.svg?v=4)
+
+## Selected projects
+
+| Project | What it does | Technologies |
+|---|---|---|
+| CyberIntel Hub | Cyber threat intelligence and security research | Python, FastAPI |
+| Brute Force Login Detector | Detects suspicious repeated login attempts | Python, Flask |
+| IEP Commerce Platform | Full-stack e-commerce application | React, Node.js, MongoDB |
+| Firewall Configuration & Security Monitoring | Network security configuration and monitoring | Linux, networking tools |
+
+## Currently exploring
+
+- Application security, VAPT and secure software development
+- AWS and cloud security fundamentals
+- AI-powered applications and automation
+- Reliable, maintainable full-stack engineering
+
+## GitHub activity
+
+![3D contribution profile](profile-3d-contrib/profile-night-view.svg)
+
+![Connect with me](connect.svg?v=4)
+
 <div align="center">
-  <sub>Animated with SVG and SMIL · Built by Sai Krishna</sub>
+  <sub>Keep learning · Keep building · Keep securing</sub>
 </div>
