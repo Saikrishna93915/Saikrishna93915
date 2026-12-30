@@ -11,13 +11,13 @@
 
 ---
 
-![About me](about-life.svg?v=5)
+![About me](about-life.svg?v=6)
 
 ![Interests beyond coding](hobbies.svg?v=4)
 
-![Technology stack](stack.svg?v=5)
+![Technology stack](stack.svg?v=6)
 
-![Developer profile](id-dashboard.svg?v=5)
+![Developer profile](id-dashboard.svg?v=6)
 
 ![Selected projects](projects.svg?v=1)
 
