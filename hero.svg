@@ -21113,4 +21113,7 @@ TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0
 TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0
 TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdM0TdP8/8P/AXhHicruOuLy
 AAAAAElFTkSuQmCC
-" x="758" y="108" width="184" height="184" preserveAspectRatio="xMidYMid meet" clip-path="url(#portraitClip)"/><circle cx="850" cy="200" r="111" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" opacity=".98"><animateTransform attributeName="transform" type="rotate" from="0 850 200" to="360 850 200" dur="32s" repeatCount="indefinite"/></circle></circle></svg>
+" x="758" y="108" width="184" height="184" preserveAspectRatio="xMidYMid meet" clip-path="url(#portraitClip)"/><circle cx="850" cy="200" r="98" fill="none" stroke="#67e8f9" stroke-width="2" opacity=".82"/>
+<circle cx="850" cy="200" r="112" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-dasharray="520 184" opacity=".96">
+<animateTransform attributeName="transform" type="rotate" from="0 850 200" to="360 850 200" dur="24s" repeatCount="indefinite"/>
+</circle></svg>
