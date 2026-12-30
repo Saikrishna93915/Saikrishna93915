@@ -40,11 +40,11 @@
 
 ### Building right now
 
-**N E X O R A I — Personal Intelligence System**
+<div align="center">
 
-*One platform for your entire digital life.*
+![NEXORA — Personal Intelligence System: One Platform. Your Entire Digital Life.](nexora-card.svg)
 
-Currently building this as a personal project, exploring how AI and automation can bring everyday digital workflows into one intelligent platform.
+</div>
 
 ## GitHub activity
 
