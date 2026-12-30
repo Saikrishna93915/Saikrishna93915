@@ -25,7 +25,7 @@
 
 <div align="center">
 
-![Currently Exploring](currently-exploring-heading.svg)
+![Currently Exploring](currently-exploring-heading.svg?v=3)
 
 ![AI](https://img.shields.io/badge/AI%20%26%20Intelligent%20Systems-8B5CF6?style=for-the-badge)
 ![Application Security](https://img.shields.io/badge/Application%20Security-06B6D4?style=for-the-badge)
@@ -36,13 +36,13 @@
 ![AI Automation](https://img.shields.io/badge/AI%20Automation%20%26%20Agents-DB2777?style=for-the-badge)
 ![Full Stack](https://img.shields.io/badge/Full--Stack%20Engineering-475569?style=for-the-badge)
 
-![Building Right Now](building-right-now-heading.svg)
+![Building Right Now](building-right-now-heading.svg?v=3)
 
 ![NEXORA — Personal Intelligence System: One Platform. Your Entire Digital Life.](nexora-card.svg)
 
-![GitHub Activity](github-activity-heading.svg)
+![GitHub Activity](github-activity-heading.svg?v=3)
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Saikrishna93915&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity)](https://github.com/Saikrishna93915)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Saikrishna93915&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity&height=180)](https://github.com/Saikrishna93915)
 
 </div>
 
