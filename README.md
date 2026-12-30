@@ -25,10 +25,26 @@
 
 ## Currently exploring
 
-- Application security, VAPT and secure software development
-- AWS and cloud security fundamentals
-- AI-powered applications and automation
-- Reliable, maintainable full-stack engineering
+<div align="center">
+
+![AI](https://img.shields.io/badge/AI%20%26%20Intelligent%20Systems-8B5CF6?style=for-the-badge)
+![Application Security](https://img.shields.io/badge/Application%20Security-06B6D4?style=for-the-badge)
+![Secure Software Development](https://img.shields.io/badge/Secure%20Software%20Development-0F766E?style=for-the-badge)
+![VAPT](https://img.shields.io/badge/VAPT%20%26%20OWASP-7C3AED?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS%20%26%20Cloud%20Fundamentals-F59E0B?style=for-the-badge)
+![Cloud Security](https://img.shields.io/badge/Cloud%20Security-2563EB?style=for-the-badge)
+![AI Automation](https://img.shields.io/badge/AI%20Automation%20%26%20Agents-DB2777?style=for-the-badge)
+![Full Stack](https://img.shields.io/badge/Full--Stack%20Engineering-475569?style=for-the-badge)
+
+</div>
+
+### Building right now
+
+**N E X O R A I — Personal Intelligence System**
+
+*One platform for your entire digital life.*
+
+Currently building this as a personal project, exploring how AI and automation can bring everyday digital workflows into one intelligent platform.
 
 ## GitHub activity
 
