@@ -42,7 +42,7 @@
 
 ![GitHub Activity](github-activity-heading.svg?v=3)
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Saikrishna93915&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20Activity&height=180)](https://github.com/Saikrishna93915)
+[![GitHub Contributions](https://ghchart.rshah.org/22c55e/Saikrishna93915)](https://github.com/Saikrishna93915)
 
 </div>
 
