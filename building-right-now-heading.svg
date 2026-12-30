@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="54" viewBox="0 0 760 54" role="img" aria-label="Building Right Now">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
-<circle cx="13" cy="25" r="4" fill="#22D3EE"><animate attributeName="opacity" values=".45;1;.45" dur="3.2s" repeatCount="indefinite"/></circle>
-<text x="29" y="33" fill="#E5E7EB" font-family="Arial,sans-serif" font-size="25" font-weight="700">Building Right Now</text>
-<path d="M29 46H735" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
-<path d="M29 46H180" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round"><animate attributeName="x2" values="100;735;100" dur="6s" repeatCount="indefinite"/></path>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="66" viewBox="0 0 760 66" role="img" aria-label="Building Right Now">
+<defs><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+<text x="380" y="31" text-anchor="middle" fill="#E5E7EB" font-family="Arial,sans-serif" font-size="25" font-weight="700">Building Right Now</text>
+<path d="M340 49H420" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M340 49H420" stroke="url(#accent)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="22 58"><animate attributeName="stroke-dashoffset" values="0;-80" dur="4.5s" repeatCount="indefinite"/></path>
+<circle cx="380" cy="49" r="2.5" fill="#22D3EE"><animate attributeName="opacity" values=".35;1;.35" dur="2.8s" repeatCount="indefinite"/></circle>
 </svg>
