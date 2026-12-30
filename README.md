@@ -23,9 +23,9 @@
 
 ![Selected projects](projects.svg?v=1)
 
-## Currently exploring
-
 <div align="center">
+
+![Currently Exploring](currently-exploring-heading.svg)
 
 ![AI](https://img.shields.io/badge/AI%20%26%20Intelligent%20Systems-8B5CF6?style=for-the-badge)
 ![Application Security](https://img.shields.io/badge/Application%20Security-06B6D4?style=for-the-badge)
@@ -36,19 +36,15 @@
 ![AI Automation](https://img.shields.io/badge/AI%20Automation%20%26%20Agents-DB2777?style=for-the-badge)
 ![Full Stack](https://img.shields.io/badge/Full--Stack%20Engineering-475569?style=for-the-badge)
 
-</div>
-
-### Building right now
-
-<div align="center">
+![Building Right Now](building-right-now-heading.svg)
 
 ![NEXORA — Personal Intelligence System: One Platform. Your Entire Digital Life.](nexora-card.svg)
 
-</div>
-
-## GitHub activity
+![GitHub Activity](github-activity-heading.svg)
 
 ![3D contribution profile](profile-3d-contrib/profile-night-view.svg)
+
+</div>
 
 ![Connect with me](connect.svg?v=5)
 
