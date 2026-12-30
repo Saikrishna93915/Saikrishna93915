@@ -30,8 +30,8 @@
   <g opacity=".3" stroke="#A5B4FC" stroke-width="1">
     <path d="M24 110H936M24 330H936"/><path d="M180 24V416M780 24V416"/>
   </g>
-  <g class="orbit" opacity=".65"><ellipse cx="480" cy="218" rx="350" ry="125" stroke="#A78BFA" stroke-width="1.2" stroke-dasharray="5 12"/><circle cx="830" cy="218" r="4" fill="#C4B5FD"/></g>
-  <g class="orbit2" opacity=".45"><ellipse cx="480" cy="218" rx="300" ry="155" stroke="#22D3EE" stroke-width="1.2" stroke-dasharray="2 14"/><circle cx="480" cy="63" r="3.5" fill="#67E8F9"/></g>
+  <g class="orbit" opacity=".22"><ellipse cx="480" cy="218" rx="350" ry="125" stroke="#A78BFA" stroke-width="1.2" stroke-dasharray="5 12"/><circle cx="830" cy="218" r="4" fill="#C4B5FD"/></g>
+  <g class="orbit2" opacity=".12"><ellipse cx="480" cy="218" rx="300" ry="155" stroke="#22D3EE" stroke-width="1.2" stroke-dasharray="2 14"/><circle cx="480" cy="63" r="3.5" fill="#67E8F9"/></g>
   <g class="pulse"><circle cx="145" cy="205" r="3" fill="#67E8F9"/><circle cx="814" cy="120" r="3" fill="#F9A8D4"/><circle cx="742" cy="350" r="2.5" fill="#C4B5FD"/></g>
   <g class="float"><rect x="92" y="78" width="120" height="34" rx="17" fill="#211B4B" stroke="#8B5CF6" stroke-opacity=".6"/><text x="152" y="100" fill="#DDD6FE" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" letter-spacing="1.4">PERSONAL AI</text></g>
   <g class="float2"><rect x="744" y="328" width="126" height="34" rx="17" fill="#102D3A" stroke="#22D3EE" stroke-opacity=".6"/><text x="807" y="350" fill="#A5F3FC" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" letter-spacing="1.2">IN DEVELOPMENT</text></g>
