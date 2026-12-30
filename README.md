@@ -7,11 +7,11 @@
 
 </div>
 
-![Animated hero with anime portrait](hero.svg?v=8)
+![Animated hero with anime portrait](hero.svg?v=9)
 
 ---
 
-![About me](about-life.svg?v=3)
+![About me](about-life.svg?v=4)
 
 ![Interests beyond coding](hobbies.svg?v=3)
 
